@@ -1,6 +1,9 @@
 
 Este pipeline tiene como objetivo explorar posibles asociaciones entre el silenciamiento epigenético y la viabilidad farmacológica, evaluando tanto los mecanismos de acción comunes como los específicos según el tejido de origen.
 
+## Origen de los datos
+Los datos utilizados en este trabajo se han obtenido a través del portal de acceso abierto DepMap, cuya URL es: https://depmap.org/portal/data_page/?tab=allData
+
 Dependencias
 -
 
